@@ -1,1 +1,1 @@
-Nice.
+If you wanna write a CampTix addon, you should extend the `Camptix_Addon` class and register your class name with `camptix_register_addon` **before** init. Addons are loaded by Camptix during init with a priority of 8. See examples in `/addons/` for details.
