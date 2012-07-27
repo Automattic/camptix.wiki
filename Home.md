@@ -16,3 +16,14 @@ After your PayPal account has been set up, browse to **Tickets** and create a ne
 * **Questions** - you can use this section to build the form users have to fill in, before they can purchase their tickets.
 
 You can save your ticket at any time, and as soon as you're comfortable with the ticket settings, hit **Publish**.
+
+### Opening Ticket Sales
+
+After publishing a ticket or two, your sales are open, but to actually allow people to purchase a ticket, you'll need to create the ticketing form. Create a new (or use an existing) page and add the `[camptix]` shortcode somewhere in your content. It's best to have only one single page with such a shortcode and CampTix will use it for pretty much everything:
+
+* List tickets available for purchase
+* Show the attendee and checkout form
+* Show a receipt after returning from PayPal
+* Show an edit attendee information form
+
+The text before and after the shortcode will be shown in all the above cases, so don't write things like "use the form below..." since there might be no form at all.
