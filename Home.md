@@ -4,6 +4,10 @@ CampTix is an easy to use event ticketing plugin for WordPress.
 
 After installing and activating the plugin, you'll need to setup your PayPal API key in **Tickets > Setup**. PayPal has a good article on [Obtaining API Credentials](https://cms.paypal.com/us/cgi-bin/?cmd=_render-content&content_ID=developer/e_howto_api_ECAPICredentials). If you're using the PayPal Sandbox, make sure you enable Sandbox Mode in CampTix. Click [here](https://developer.paypal.com/) for more information about the Sandbox.
 
+### Configuring PayPal IPN
+
+CampTix will automatically choose the correct IPN URLs for PayPal to send notifications to, but you'll have to make sure that IPN is turned on for your PayPal account. Go to Profile > My Selling Tools > Instant payment notifications > Enable. You will be asked to enter a notifications URL, you can just use your site URL, and make sure you select **Receive IPN messages**.
+
 ### Creating Tickets
 
 After your PayPal account has been set up, browse to **Tickets** and create a new ticket, just like you would create a new post or page. Tickets have a few different options and fields, here's a quick overview:
@@ -51,7 +55,16 @@ You can save the coupon as a draft at any point, but it has to be **Published** 
 
 ## Attendees
 
-TBA
+Under **Tickets > Attendees** you will find a list of people who have signed up (or who have tried to sign up) for your event. You can use the search box to find attendees by name, e-mail, transaction ID, etc. Attendees can have several different statuses:
+
+* **Published** - form was filled out and payment was completed.
+* **Draft** - an attendee has filled the purchase form and sent to PayPal, but has not completed the payment at PayPal yet. Draft attendees will be set to **Timeout** if they never return from PayPal.
+* **Pending** - the payment was made, but was not completed yet, usually caused by echeck payments. Pending payments will be processed as soon as their status is changed at PayPal (if IPN is configured). Pending payments count towards the ticket totals, and are exported together with Published payments.
+* **Cancelled** - used when the buyer hits Cancel before completing the purchase at PayPal.
+* **Timeout** - when a purchase has been initiated but never completed, a **Draft** ticket will turn into this state.
+* **Refunded** - when a ticket is refunded, initiated by the buyer or the seller. You'll need a properly configured IPN to make this work.
+
+You can further click on any of the attendees is the list to learn more about them. **Note** that changing statuses, creating or deleting attendees manually, may cause errors in your Revenue reports, so try to avoid that as much as possible.
 
 ## The Tools Submenu
 
