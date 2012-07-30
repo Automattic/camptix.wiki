@@ -62,10 +62,15 @@ You can save the coupon as a draft at any point, but it has to be **Published** 
 Under **Tickets > Attendees** you will find a list of people who have signed up (or who have tried to sign up) for your event. You can use the search box to find attendees by name, e-mail, transaction ID, etc. Attendees can have several different statuses:
 
 * **Published** - form was filled out and payment was completed.
+
 * **Draft** - an attendee has filled the purchase form and sent to PayPal, but has not completed the payment at PayPal yet. Draft attendees will be set to **Timeout** if they never return from PayPal.
+
 * **Pending** - the payment was made, but was not completed yet, usually caused by echeck payments. Pending payments will be processed as soon as their status is changed at PayPal (if IPN is configured). Pending payments count towards the ticket totals, and are exported together with Published payments.
+
 * **Cancelled** - used when the buyer hits Cancel before completing the purchase at PayPal.
+
 * **Timeout** - when a purchase has been initiated but never completed, a **Draft** ticket will turn into this state.
+
 * **Refunded** - when a ticket is refunded, initiated by the buyer or the seller. You'll need a properly configured IPN to make this work.
 
 You can further click on any of the attendees is the list to learn more about them. **Note** that changing statuses, creating or deleting attendees manually, may cause errors in your Revenue reports, so try to avoid that as much as possible.
