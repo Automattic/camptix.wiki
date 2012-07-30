@@ -8,6 +8,10 @@ After installing and activating the plugin, you'll need to setup your PayPal API
 
 CampTix will automatically choose the correct IPN URLs for PayPal to send notifications to, but you'll have to make sure that IPN is turned on for your PayPal account. Go to Profile > My Selling Tools > Instant payment notifications > Enable. You will be asked to enter a notifications URL, you can just use your site URL, and make sure you select **Receive IPN messages**.
 
+## Tickets and Coupons
+
+As soon as PayPal is configured, you should create a ticket or two and start selling.
+
 ### Creating Tickets
 
 After your PayPal account has been set up, browse to **Tickets** and create a new ticket, just like you would create a new post or page. Tickets have a few different options and fields, here's a quick overview:
