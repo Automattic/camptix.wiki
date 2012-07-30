@@ -75,7 +75,7 @@ Under **Tickets > Attendees** you will find a list of people who have signed up 
 
 You can further click on any of the attendees is the list to learn more about them. **Note** that changing statuses, creating or deleting attendees manually, may cause errors in your Revenue reports, so try to avoid that as much as possible.
 
-## The Tools Submenu
+## Summaries, Revenue, and more
 
 If you browse to **Tickets > Tools** you'll see a bunch of cool stuff that will help you with your ticketing workflow. Here's a brief description of each section:
 
