@@ -2,19 +2,21 @@ CampTix is an easy to use event ticketing plugin for WordPress.
 
 ## Getting Started
 
-After installing and activating the plugin, you'll need to setup your PayPal API key in **Tickets > Setup**. PayPal has a good article on [Obtaining API Credentials](https://cms.paypal.com/us/cgi-bin/?cmd=_render-content&content_ID=developer/e_howto_api_ECAPICredentials). If you're using the PayPal Sandbox, make sure you enable Sandbox Mode in CampTix. Click [here](https://developer.paypal.com/) for more information about the Sandbox.
+After installing and activating the plugin, you'll need to do some configuration. Browse to **Tickets > Setup** and follow the on-screen instructions. On the **Payment** tab, you should enable one or more payment methods for your event, and configure them. CampTix currently ships with one payment method which is PayPal Express Checkout. PayPal has a good article on [Obtaining API Credentials](https://cms.paypal.com/us/cgi-bin/?cmd=_render-content&content_ID=developer/e_howto_api_ECAPICredentials). If you're using the PayPal Sandbox, make sure you enable Sandbox Mode for your payment method. Click [here](https://developer.paypal.com/) for more information about the Sandbox.
 
 ### Configuring PayPal IPN
 
 CampTix will automatically choose the correct IPN URLs for PayPal to send notifications to, but you'll have to make sure that IPN is turned on for your PayPal account. Go to Profile > My Selling Tools > Instant payment notifications > Enable. You will be asked to enter a notifications URL, you can just use your site URL, and make sure you select **Receive IPN messages**.
 
+You will need IPN configured and working if you'd like to use echecks, track refunded transactions, chargebacks and so on.
+
 ## Tickets and Coupons
 
-As soon as PayPal is configured, you should create a ticket or two and start selling.
+As soon as your payment method is configured, you should create a ticket or two and start selling.
 
 ### Creating Tickets
 
-After your PayPal account has been set up, browse to **Tickets** and create a new ticket, just like you would create a new post or page. Tickets have a few different options and fields, here's a quick overview:
+After your payment methods have been set up, browse to **Tickets** and create a new ticket, just like you would create a new post or page. Tickets have a few different options and fields, here's a quick overview:
 
 * **Ticket Title** - as the name suggests, this is the ticket title which will be displayed on the ticketing page, an will appear in your PayPal reports and receipts
 
@@ -63,11 +65,11 @@ Under **Tickets > Attendees** you will find a list of people who have signed up 
 
 * **Published** - form was filled out and payment was completed.
 
-* **Draft** - an attendee has filled the purchase form and sent to PayPal, but has not completed the payment at PayPal yet. Draft attendees will be set to **Timeout** if they never return from PayPal.
+* **Draft** - an attendee has filled the purchase form and sent to a payment gateway, but has not completed the payment yet. Draft attendees will be set to **Timeout** if they never return from the chosen payment gateway.
 
-* **Pending** - the payment was made, but was not completed yet, usually caused by echeck payments. Pending payments will be processed as soon as their status is changed at PayPal (if IPN is configured). Pending payments count towards the ticket totals, and are exported together with Published payments.
+* **Pending** - the payment was made, but was not completed yet, usually caused by echeck payments, or other payments that need to be reviewed. Pending payments will be processed as soon as their status is changed at the payment gateway if IPN is configured. Pending payments count towards the ticket totals, and are exported together with Published payments. If IPN has not been set up, you will have to process pending payments manually.
 
-* **Cancelled** - used when the buyer hits Cancel before completing the purchase at PayPal.
+* **Cancelled** - used when the buyer cancels their payment at the payment gateway.
 
 * **Timeout** - when a purchase has been initiated but never completed, a **Draft** ticket will turn into this state.
 
