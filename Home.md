@@ -79,7 +79,13 @@ You can further click on any of the attendees is the list to learn more about th
 
 ### Attendees List
 
-You can create a list of attendees on any page by using the `[camptix_attendees]` shortcode. This will create a list of avatars, names, URLs and Twitter handles if provided by the attendees. You can style the list with CSS, each item is fairly easy to target with selectors. You can even change the number of columns by changing the width of each attendee in the list.
+You can create a list of attendees on any page by using the `[camptix_attendees]` shortcode. This will create a list of avatars, names, URLs and Twitter handles if provided by the attendees. You can style the list with CSS, each item is fairly easy to target with selectors. You can change the number of columns using the `columns` attribute, like this:
+
+```
+[camptix_attendees columns="2"]
+```
+
+As of version 1.2, the default number of columns is three.
 
 ## Summaries, Revenue, and more
 
