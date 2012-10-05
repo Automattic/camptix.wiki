@@ -98,3 +98,8 @@ If you browse to **Tickets > Tools** you'll see a bunch of cool stuff that will 
 * **Export** - allows you to export all your attendee data in various formats. This is useful when you need to work with a badge-printing company (you can just send them the CSV), or print a registration list, or just backup your CampTix data.
 
 * **Notify** - is a very simple e-mail client. It allows you to send a message to your attendees, useful to send out reminders, or offers, before or after your event. You can even use shortcodes in your messages to make them more personalized. Hit the **Preview** button to see what a message will look like. At the bottom of the page you'll also find a History of sent messages.
+
+## Other topics
+
+* [Creating a Payment Method](https://github.com/Automattic/camptix/wiki/Creating-a-Payment-Method)
+* [Addons](https://github.com/Automattic/camptix/wiki/Addons)
