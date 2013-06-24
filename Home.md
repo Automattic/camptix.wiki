@@ -103,3 +103,4 @@ If you browse to **Tickets > Tools** you'll see a bunch of cool stuff that will 
 
 * [Creating a Payment Method](https://github.com/Automattic/camptix/wiki/Creating-a-Payment-Method)
 * [Addons](https://github.com/Automattic/camptix/wiki/Addons)
+* [Manually upgrading via WP-CLI](https://github.com/Automattic/camptix/wiki/Manually-upgrading-via-WP-CLI)
