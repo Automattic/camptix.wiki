@@ -59,6 +59,12 @@ Coupons are discount codes you can give to your attendees. To create a new coupo
 
 You can save the coupon as a draft at any point, but it has to be **Published** in order to work.
 
+### Refunds
+
+The Refunds feature allows an attendee to cancel the ticket they purchased and get a full refund. Once a ticket is refunded, it goes back into the pool of available tickets for someone else to buy.
+
+Refunds are turned off by default, but you can enable them by going to the <b>Setup &gt; General</b> screen. If you'd like, you can choose a cut-off date, after which refunds will no longer be available. That can be useful if you want to have a final head-count a few days before the event starts, or avoid fluctuations in the budget close to the event.
+
 ## Attendees
 
 Under **Tickets > Attendees** you will find a list of people who have signed up (or who have tried to sign up) for your event. You can use the search box to find attendees by name, e-mail, transaction ID, etc. Attendees can have several different statuses:
