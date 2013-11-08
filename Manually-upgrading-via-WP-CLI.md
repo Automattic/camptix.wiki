@@ -12,4 +12,6 @@ To do that, follow these steps:
 
 `add_filter( 'camptix_enable_automatic_upgrades', '__return_false' );`
 
-3) `cd` to the root of your WordPress installation, and run `wp camptix upgrade`
+3) Upgrade to the latest version of CampTix
+
+4) `cd` to the root of your WordPress installation, and run `wp camptix upgrade`
