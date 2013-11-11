@@ -3,7 +3,7 @@ CampTix supports many different methods of logging details about ticket creation
 ## Meta
 The default method used is 'Meta' logging, where details related to a specific attendee are displayed in a meta box on each attendee's record in the Attendees page.
 
-The downside to the Meta method is that not all information related to an attendee is recorded. Specifically, many transaction details are not recorded, so troubleshooting problems with payment gateways can be difficult. You should try the Database or File methods instead.
+The downside to the Meta method is that not all information related to an attendee is recorded. Specifically, many transaction details are not recorded, so troubleshooting problems with payment gateways can be difficult. You should try the Database method instead.
 
 ## Database
 If you're running a WordPress MultiSite network, you can install the [CampTix Network Tools](http://wordpress.org/plugins/camptix-network-tools/) plugin and then logs for all sites on the network will be stored in the database and displayed in the Network Admin area.
