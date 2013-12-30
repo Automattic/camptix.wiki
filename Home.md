@@ -105,6 +105,10 @@ If you browse to **Tickets > Tools** you'll see a bunch of cool stuff that will 
 
 * **Notify** - is a very simple e-mail client. It allows you to send a message to your attendees, useful to send out reminders, or offers, before or after your event. You can even use shortcodes in your messages to make them more personalized. Hit the **Preview** button to see what a message will look like. At the bottom of the page you'll also find a History of sent messages.
 
+## Displaying stats
+
+You can use the `[camptix_stats]` shortcode to display stats on your event. For example, you can show how many tickets have been sold by adding `[camptix_stats stat="sold"]` to a post. The valid stats are "sold", "remaining", "subtotal", "discounted", "revenue", and "last_modified".
+
 ## Other topics
 
 * [Creating a Payment Method](https://github.com/Automattic/camptix/wiki/Creating-a-Payment-Method)
