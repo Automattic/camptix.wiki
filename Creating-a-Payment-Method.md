@@ -112,3 +112,7 @@ Might be confusing at first, but it's actually really easy. You can then access 
 To better understand how payment methods work, please read the existing payment methods implemented in CampTix. You can find them in the `addons` directory, their names start with `payment-*.php`. You might also find the `inc/class-camptix-payment-method.php` file useful.
 
 If you have any questions or trouble creating your own payment method, please get in touch, we'll be happy to help. If you have created a payment method for CampTix, consider contributing it back to CampTix by opening a pull request.
+
+## Open Source Your Work
+
+If you create a new addon for CampTix, we strongly encourage you to [release it in the WordPress.org plugin directory](http://wordpress.org/plugins/about/), so that others can benefit from the work you've done, and also contribute back to it.
