@@ -59,6 +59,8 @@ Coupons are discount codes you can give to your attendees. To create a new coupo
 
 You can save the coupon as a draft at any point, but it has to be **Published** in order to work.
 
+Also, if no coupons are available (because they're not published, the quantity is 0, or the availability date has passed) then the field that attendees use to enter a coupon code on the registration form will not be shown.
+
 ### Refunds
 
 The Refunds feature allows an attendee to cancel the ticket they purchased and get a full refund. Once a ticket is refunded, it goes back into the pool of available tickets for someone else to buy.
