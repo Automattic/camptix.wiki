@@ -81,6 +81,8 @@ Under **Tickets > Attendees** you will find a list of people who have signed up 
 
 * **Timeout** - when a purchase has been initiated but never completed, a **Draft** ticket will turn into this state.
 
+* **Failed** - used when the payment gateway fails to collect payment, usually because the credit card was declined due to the wrong name/address being entered, insufficient funds, etc.
+
 * **Refunded** - when a ticket is refunded, initiated by the buyer or the seller. You'll need a properly configured IPN to make this work.
 
 You can further click on any of the attendees is the list to learn more about them. **Note** that changing statuses, creating or deleting attendees manually, may cause errors in your Revenue reports, so try to avoid that as much as possible.
