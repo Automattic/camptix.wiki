@@ -97,6 +97,12 @@ You can create a list of attendees on any page by using the `[camptix_attendees]
 
 As of version 1.2, the default number of columns is three.
 
+You can pass a comma-separated list of ticket IDs to the tickets parameter if you want to restrict the list to only attendees who’ve purchased certain tickets.
+
+```
+[camptix_attendees tickets="53,85"]
+```
+
 ## Summaries, Revenue, and more
 
 If you browse to **Tickets > Tools** you'll see a bunch of cool stuff that will help you with your ticketing workflow. Here's a brief description of each section:
